@@ -78,7 +78,7 @@ export const projects: Project[] = [
     name: 'Campus Coupon',
     short: 'Student rewards app',
     problem:
-      'Central University of Technology (Welkom campus) struggled with poor event attendance, which sometimes led to over-catering and wasted money. Campus Coupon gives students points for attending, which they redeem for cafeteria meals, while staff manage events, attendance and redemptions in a web portal. Team project (ITC327W, Prominent Programmers).',
+      'Central University of Technology (Welkom campus) struggled with poor event attendance, which sometimes led to over-catering and wasted money. Campus Coupon gives students points for attending, which they redeem for cafeteria meals, while staff manage events, attendance and redemptions in a web portal. I built the Flutter student app, and the Student Development Office approved the project as solving about 90% of their event-monitoring problem. Team project (ITC327W, Prominent Programmers).',
     role: 'Flutter Developer (team project)',
     year: '2026',
     image: asset('img/campus-coupon.png'),
