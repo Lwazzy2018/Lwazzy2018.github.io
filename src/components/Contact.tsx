@@ -30,7 +30,7 @@ export default function Contact() {
             <p className="text-xs font-bold tracking-[0.16em] uppercase opacity-80">Contact</p>
             <h2 className="mt-4 font-display text-3xl font-extrabold tracking-tight sm:text-5xl">Let's build something great.</h2>
             <p className="mt-5 max-w-md text-lg opacity-85">
-              Open to junior developer opportunities, graduate programmes and collaborations.
+              Open to entry-level roles in IT support, software and data, as well as graduate programmes and internships.
             </p>
 
             <div className="mt-7 flex flex-wrap items-center gap-3">

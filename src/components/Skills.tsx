@@ -1,20 +1,24 @@
-import { skills } from '../data/content'
+import { skillGroups } from '../data/content'
 import SectionHeader from './SectionHeader'
 
 export default function Skills() {
   return (
     <section id="skills" className="container-x py-12 sm:py-16">
       <SectionHeader eyebrow="Skills" title="Technical skills" />
-      <ul className="flex flex-wrap gap-3">
-        {skills.map((s) => (
-          <li
-            key={s}
-            className="clay-sm rounded-2xl bg-surface px-5 py-3 font-display text-base font-bold transition-all duration-200 hover:-translate-y-1 hover:text-accent sm:text-lg"
-          >
-            {s}
-          </li>
+      <div className="grid gap-6 md:grid-cols-2">
+        {skillGroups.map((g) => (
+          <div key={g.title} className="card p-6 sm:p-7">
+            <h3 className="font-display text-xl font-bold">{g.title}</h3>
+            <ul className="mt-4 flex flex-wrap gap-2.5">
+              {g.skills.map((s) => (
+                <li key={s} className="tag">
+                  {s}
+                </li>
+              ))}
+            </ul>
+          </div>
         ))}
-      </ul>
+      </div>
     </section>
   )
 }

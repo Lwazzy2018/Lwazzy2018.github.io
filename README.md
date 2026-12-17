@@ -1,6 +1,6 @@
 # Lwazi Nkambule – Portfolio
 
-Personal portfolio of **Lwazi Nkambule**, Junior Software Developer (Flutter & C#).
+Personal portfolio of **Lwazi Nkambule**, IT Graduate (Support, Software & Data).
 
 **Live site:** https://lwazzy2018.github.io/
 

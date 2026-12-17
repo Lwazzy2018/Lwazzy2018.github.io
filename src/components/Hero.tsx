@@ -20,7 +20,7 @@ export default function Hero() {
           </p>
 
           <h1 className="mt-3 font-display text-5xl leading-[1.02] font-extrabold tracking-tight sm:text-6xl lg:text-[76px]">
-            Building digital experiences through <span className="text-accent">code.</span>
+            Solving real problems with <span className="text-accent">technology.</span>
           </h1>
 
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted">{profile.intro}</p>

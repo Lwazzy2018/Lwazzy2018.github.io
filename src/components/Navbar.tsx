@@ -46,7 +46,7 @@ export default function Navbar({ palette, onChoosePalette }: Props) {
                   {l.label}
                 </a>
               </li>
-              {i === 0 && <ProjectsMenu />}
+              {i === 1 && <ProjectsMenu />}
             </Fragment>
           ))}
         </ul>
@@ -87,7 +87,7 @@ export default function Navbar({ palette, onChoosePalette }: Props) {
                     {l.label}
                   </a>
                 </li>
-                {i === 0 && (
+                {i === 1 && (
                   <li className="border-b border-line py-3.5">
                     <p className="font-display text-lg font-bold">Projects</p>
                     <ul className="mt-2 space-y-1">

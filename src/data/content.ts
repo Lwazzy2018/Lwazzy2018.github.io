@@ -5,11 +5,11 @@ const asset = (path: string) => `${import.meta.env.BASE_URL}${path}`
 
 export const profile = {
   name: 'Lwazi Nkambule',
-  title: 'Junior Software Developer',
-  specialty: 'Flutter & C#',
-  heading: 'Building digital experiences through code.',
+  title: 'IT Graduate',
+  specialty: 'Support, Software & Data',
+  heading: 'Solving real problems with technology.',
   intro:
-    'Junior Software Developer passionate about building mobile and web applications using Flutter and C#.',
+    "I hold a Diploma in Information Technology from CUT and have volunteered as an ICT intern since March 2025. I'm comfortable with hardware repair, databases and building full applications, and I'm looking for an entry-level IT role where I can contribute and keep learning.",
   location: 'South Africa',
   availability: 'Available January 2027',
   workPreference: 'On-site, hybrid or remote',
@@ -79,7 +79,7 @@ export const projects: Project[] = [
     short: 'Student rewards app',
     problem:
       'Central University of Technology (Welkom campus) struggled with poor event attendance, which sometimes led to over-catering and wasted money. Campus Coupon gives students points for attending, which they redeem for cafeteria meals, while staff manage events, attendance and redemptions in a web portal. Team project (ITC327W, Prominent Programmers).',
-    role: 'WIL Group project',
+    role: 'Flutter Developer (team project)',
     year: '2026',
     image: asset('img/campus-coupon.png'),
     tech: ['Flutter', 'ASP.NET Core MVC', 'Supabase', 'PostgreSQL'],
@@ -89,12 +89,6 @@ export const projects: Project[] = [
       liveLabel: 'Student app',
       more: [{ label: 'Admin portal', url: 'https://campus-coupon-admin.onrender.com' }],
     },
-    demo: [
-      { role: 'Admin portal: admin', username: 'Lwazi@cut.ac.za', password: 'Lwazzy@2002!' },
-      { role: 'Admin portal: cafeteria', username: 'caf@cut.ac.za', password: 'Lwazzy@2002!' },
-    ],
-    demoNote:
-      'Please look around but do not add, edit or delete anything on the admin side. This is a shared demo, and changes affect everyone who visits after you.',
   },
   
   {
@@ -121,8 +115,11 @@ export const experience = [
     org: 'KwaZangwa (Pty) Ltd',
     period: 'March 2025 – Present',
     current: true,
-    description:
-      'Supporting ICT operations and developing practical technical skills through hands-on experience.',
+    highlights: [
+      'Diagnose and repair faulty electronic devices, replacing damaged components.',
+      'Refurbish used devices and test them to confirm they work correctly.',
+      'Follow workplace safety procedures when handling electronic components and tools.',
+    ],
   },
 ]
 
@@ -130,37 +127,54 @@ export const education = [
   {
     school: 'Central University of Technology (CUT)',
     qualification: 'Diploma in Information Technology',
-    period: '2024 – December 2026',
+    period: 'Completed December 2026',
   },
  
 ]
 
-export const skills = [
-  // Mobile & web
-  'Flutter',
-  'Dart',
-  'React',
-  'TypeScript',
-  'Tailwind CSS',
-  // Back end
-  'C#',
-  'ASP.NET Core',
-  'REST APIs',
-  'Entity Framework Core',
-  'Authentication (JWT)',
-  // Data & cloud
-  'Firebase (Auth & Firestore)',
-  'Supabase',
-  'PostgreSQL',
-  'SQL Server',
-  'Docker',
-  'Render (cloud hosting)',
-  // AI
-  'AI integration (Gemini / OpenAI APIs)',
-  // Ways of working
-  'Git & GitHub',
-  'Automated testing',
-  'Hardware Repair',
+// Skills are shown in groups. Add, remove or reorder freely.
+export const skillGroups = [
+  {
+    title: 'IT support & hardware',
+    skills: [
+      'Hardware repair',
+      'Fault-finding',
+      'Component replacement',
+      'Device testing',
+      'Basic networking (TCP/IP)',
+      'Linux command line',
+      'PowerShell',
+    ],
+  },
+  {
+    title: 'Data & databases',
+    skills: ['SQL Server', 'PostgreSQL', 'Supabase', 'Firebase (Auth & Firestore)', 'Data analysis basics', 'Excel'],
+  },
+  {
+    title: 'Software development',
+    skills: [
+      'C#',
+      'ASP.NET Core',
+      'Entity Framework Core',
+      'REST APIs',
+      'Authentication (JWT)',
+      'Flutter',
+      'Dart',
+      'React',
+      'TypeScript',
+      'Tailwind CSS',
+    ],
+  },
+  {
+    title: 'Cloud, tools & AI',
+    skills: [
+      'Git & GitHub',
+      'Docker',
+      'Render (cloud hosting)',
+      'Automated testing',
+      'AI integration (Gemini / OpenAI APIs)',
+    ],
+  },
 ]
 
 export const certificates = [

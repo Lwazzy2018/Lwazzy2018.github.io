@@ -142,7 +142,9 @@ function ProjectCard({ p, index, onOpen }: { p: Project; index: number; onOpen: 
 export default function Projects({ onOpen }: Props) {
   return (
     <section id="work" className="container-x py-12 sm:py-16">
-      <SectionHeader eyebrow="Projects" title="Selected work" />
+      <SectionHeader eyebrow="Projects" title="Selected work">
+        <p className="max-w-sm text-sm text-muted">Live demos may take up to a minute to load the first time you open them.</p>
+      </SectionHeader>
       <div className="grid gap-6 md:grid-cols-2">
         {projects.map((p, i) => (
           <ProjectCard key={p.id} p={p} index={i} onOpen={onOpen} />
