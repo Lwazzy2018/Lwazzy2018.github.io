@@ -73,6 +73,20 @@ export const projects: Project[] = [
       live: 'https://owen-tours-demo-web.onrender.com',
     },
   },
+  {
+    id: 'helpdesk-agent',
+    name: 'HelpDesk Agent',
+    short: 'AI IT support agent',
+    problem:
+      'Small companies get the same IT questions every day: printer offline, VPN not connecting, locked accounts. HelpDesk Agent is an AI assistant that answers from a knowledge base of help articles (RAG), and uses tool-calling to log support tickets, check ticket status and start password resets. A trace panel shows every tool the agent calls. It works with OpenAI or a free local model, and has an offline demo mode and xUnit tests run by GitHub Actions.',
+    role: 'Developer',
+    year: '2026',
+    image: asset('img/helpdesk-agent.png'),
+    tech: ['C#', '.NET 8', 'ASP.NET Core', 'LLM tool-calling', 'RAG', 'xUnit', 'GitHub Actions'],
+    links: {
+      github: 'https://github.com/Lwazzy2018/helpdesk-agent',
+    },
+  },
       {
     id: 'campus-coupon',
     name: 'Campus Coupon',
