@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Fore Brothers Transport | Plant Hire, Transport & Supply in Hazyview</title>
+  <meta name="description" content="Fore Brothers Transport (Pty) Ltd, Hazyview. Plant hire, transportation, supply and delivery of building materials, and truck bins. Call 082 541 4468." />
+  <style>
+    :root {
+      --slate: #1C2430;
+      --slate-2: #2A3544;
+      --orange: #F28C28;
+      --orange-dark: #D9741A;
+      --sand: #F6F3EE;
+      --ink: #222A35;
+      --ink-soft: #5B6573;
+      --line: #E4DED4;
+      --radius: 14px;
+      --shadow: 0 12px 32px rgba(28, 36, 48, 0.10);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; color: var(--ink); background: #fff; line-height: 1.6; }
+    a { color: inherit; }
+    .wrap { width: min(1120px, 92%); margin: 0 auto; }
+
+    .concept { background: #000; color: #fff; font-size: 0.85rem; text-align: center; padding: 7px 12px; }
+    .concept strong { color: var(--orange); }
+
+    header.site { position: sticky; top: 0; z-index: 20; background: rgba(28,36,48,0.97); color: #fff; }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 72px; gap: 16px; }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+    .mark { width: 44px; height: 44px; border-radius: 10px; background: var(--orange); display: grid; place-items: center; font-weight: 900; color: var(--slate); font-size: 1.05rem; letter-spacing: -0.03em; }
+    .brand b { display: block; font-size: 1.05rem; letter-spacing: 0.02em; }
+    .brand small { display: block; font-size: 0.72rem; color: #b9c2cf; letter-spacing: 0.12em; text-transform: uppercase; }
+    .nav ul { list-style: none; display: flex; gap: 24px; margin: 0; padding: 0; }
+    .nav ul a { text-decoration: none; font-weight: 600; color: #d4dae3; }
+    .nav ul a:hover { color: var(--orange); }
+    .menu-toggle { display: none; background: none; border: 0; font-size: 1.6rem; color: #fff; cursor: pointer; }
+
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 22px; border-radius: 10px; font-weight: 700; text-decoration: none; border: 0; cursor: pointer; font-size: 1rem; transition: transform .15s, background .15s; }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-orange { background: var(--orange); color: var(--slate); }
+    .btn-orange:hover { background: var(--orange-dark); }
+    .btn-line { background: transparent; border: 2px solid #fff; color: #fff; }
+    .btn-dark { background: var(--slate); color: #fff; }
+    .nav .btn { padding: 9px 16px; font-size: 0.95rem; }
+
+    /* Hero with a drawn construction scene */
+    .hero { background: var(--slate); color: #fff; overflow: hidden; position: relative; }
+    .hero::before { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(135deg, rgba(255,255,255,0.025) 0 18px, transparent 18px 36px); }
+    .hero-grid { position: relative; display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 40px; align-items: center; padding: 76px 0 70px; }
+    .eyebrow { display: inline-block; border: 1px solid rgba(242,140,40,0.6); color: var(--orange); font-weight: 700; font-size: 0.82rem; letter-spacing: 0.08em; text-transform: uppercase; padding: 6px 12px; border-radius: 999px; margin-bottom: 18px; }
+    h1 { font-size: clamp(2.3rem, 5vw, 3.6rem); line-height: 1.06; margin: 0 0 18px; letter-spacing: -0.02em; }
+    h1 span { color: var(--orange); }
+    .lead { font-size: 1.12rem; color: #c9d1dc; max-width: 40ch; margin: 0 0 28px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+    .trust { display: flex; flex-wrap: wrap; gap: 22px; margin-top: 30px; color: #c9d1dc; font-weight: 600; font-size: 0.95rem; }
+    .trust span::before { content: "■"; color: var(--orange); margin-right: 8px; font-size: 0.7rem; vertical-align: 2px; }
+    .scene { width: 100%; height: auto; }
+
+    .hazard { height: 10px; background: repeating-linear-gradient(135deg, var(--orange) 0 18px, var(--slate) 18px 36px); }
+
+    section { padding: 78px 0; }
+    .section-head { max-width: 660px; margin-bottom: 38px; }
+    .kicker { text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.78rem; font-weight: 800; color: var(--orange-dark); }
+    .section-head h2 { font-size: clamp(1.7rem, 3.4vw, 2.4rem); margin: 6px 0 10px; color: var(--slate); letter-spacing: -0.01em; }
+    .section-head p { margin: 0; color: var(--ink-soft); font-size: 1.05rem; }
+
+    .services { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+    .service { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; box-shadow: var(--shadow); display: flex; flex-direction: column; }
+    .service .ico { width: 54px; height: 54px; border-radius: 12px; background: var(--sand); display: grid; place-items: center; margin-bottom: 16px; }
+    .service h3 { margin: 0 0 8px; color: var(--slate); font-size: 1.2rem; }
+    .service p { margin: 0 0 14px; color: var(--ink-soft); font-size: 0.97rem; flex: 1; }
+    .service ul { margin: 0 0 18px; padding-left: 18px; color: var(--ink-soft); font-size: 0.93rem; }
+    .service a { font-weight: 700; color: var(--orange-dark); text-decoration: none; }
+    .todo { background: #FFF1D6; border: 1px dashed #C77A12; color: #7A4A08; padding: 2px 8px; border-radius: 6px; font-size: 0.78rem; font-weight: 700; white-space: nowrap; }
+
+    .alt { background: var(--sand); }
+    .about { display: grid; grid-template-columns: 1fr 1fr; gap: 44px; align-items: center; }
+    .about p { color: var(--ink-soft); font-size: 1.05rem; }
+    .values { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .value { background: #fff; border-radius: 12px; padding: 20px; border-left: 5px solid var(--orange); }
+    .value b { display: block; color: var(--slate); margin-bottom: 4px; }
+    .value span { color: var(--ink-soft); font-size: 0.93rem; }
+
+    .areas { display: flex; flex-wrap: wrap; gap: 10px; }
+    .area { background: #fff; border: 1px solid var(--line); padding: 8px 14px; border-radius: 999px; font-weight: 600; color: var(--slate); }
+
+    .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; counter-reset: s; }
+    .step { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; }
+    .step::before { counter-increment: s; content: "0" counter(s); display: block; font-size: 2rem; font-weight: 900; color: var(--orange); line-height: 1; margin-bottom: 10px; }
+    .step h3 { margin: 0 0 6px; color: var(--slate); }
+    .step p { margin: 0; color: var(--ink-soft); }
+
+    .quote { background: var(--slate); color: #fff; border-radius: 24px; padding: 48px; display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+    .quote .kicker { color: var(--orange); }
+    .quote h2 { margin: 6px 0 10px; font-size: 2rem; }
+    .quote p { color: #c9d1dc; }
+    .contacts { list-style: none; padding: 0; margin: 22px 0 0; display: grid; gap: 10px; }
+    .contacts a, .contacts div { display: flex; align-items: center; gap: 12px; background: var(--slate-2); border-radius: 10px; padding: 13px 16px; text-decoration: none; font-weight: 700; color: #fff; }
+    .contacts a:hover { background: #344256; }
+    .contacts small { display: block; font-weight: 500; color: #aeb8c6; font-size: 0.8rem; }
+    form { background: #fff; color: var(--ink); border-radius: 16px; padding: 26px; display: grid; gap: 12px; }
+    form h3 { margin: 0 0 4px; color: var(--slate); }
+    label { font-weight: 700; font-size: 0.9rem; display: grid; gap: 6px; }
+    input, select, textarea { font: inherit; padding: 11px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--sand); color: var(--ink); }
+    input:focus, select:focus, textarea:focus { outline: 3px solid #FBD3A6; border-color: var(--orange); }
+    .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .form-note { font-size: 0.82rem; color: var(--ink-soft); margin: 0; }
+
+    footer { background: #11161D; color: #9aa5b4; padding: 34px 0 90px; font-size: 0.9rem; }
+    .foot { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+
+    .wa-float { position: fixed; right: 18px; bottom: 18px; z-index: 30; width: 60px; height: 60px; border-radius: 50%; background: #25D366; display: grid; place-items: center; box-shadow: 0 8px 24px rgba(0,0,0,0.25); }
+
+    @media (max-width: 960px) { .services { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 860px) {
+      .hero-grid, .about, .quote { grid-template-columns: 1fr; }
+      .hero-grid { padding: 54px 0; }
+      .steps { grid-template-columns: 1fr; }
+      .quote { padding: 28px; }
+      .nav ul { display: none; position: absolute; top: 72px; left: 0; right: 0; flex-direction: column; gap: 0; background: var(--slate); }
+      .nav ul.open { display: flex; }
+      .nav ul li a { display: block; padding: 14px 4%; }
+      .menu-toggle { display: block; }
+      .nav .btn { display: none; }
+    }
+    @media (max-width: 520px) {
+      .services, .values, .row2 { grid-template-columns: 1fr; }
+      section { padding: 56px 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="concept"><strong>Concept preview</strong> &middot; website design proposal for Fore Brothers Transport by Lwazi Nkambule. Not the official site yet.</div>
+
+  <header class="site">
+    <nav class="nav wrap" aria-label="Main">
+      <a href="#top" class="brand"><span class="mark" aria-hidden="true">FB</span><span><b>FORE BROTHERS</b><small>Transport (Pty) Ltd</small></span></a>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <ul id="menu">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#quote">Contact</a></li>
+      </ul>
+      <a class="btn btn-orange" href="#quote">Get a quote</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" style="padding:0">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow">Hazyview, Mpumalanga &middot; Since 2017</span>
+          <h1>Plant hire, transport &amp; supply <span>you can rely on.</span></h1>
+          <p class="lead">Fore Brothers Transport is a black-owned company delivering machinery, materials and transport for construction projects across the Lowveld.</p>
+          <div class="cta-row">
+            <a class="btn btn-orange" href="#quote">Request a quote</a>
+            <a class="btn btn-line" href="tel:+27825414468">Call 082 541 4468</a>
+          </div>
+          <div class="trust"><span>Black-owned</span><span>Open 7 days</span><span>Hazyview based</span></div>
+        </div>
+        <svg class="scene" viewBox="0 0 520 360" role="img" aria-label="Illustration of an excavator and a tipper truck">
+          <rect x="0" y="300" width="520" height="60" fill="#2A3544"/>
+          <rect x="0" y="298" width="520" height="4" fill="#F28C28"/>
+          <path d="M300 300 L330 250 L470 250 L500 300 Z" fill="#8A6A4A"/>
+          <!-- tipper truck -->
+          <rect x="250" y="190" width="170" height="70" rx="6" fill="#F28C28"/>
+          <path d="M250 190 L420 190 L410 175 L262 175 Z" fill="#D9741A"/>
+          <rect x="420" y="205" width="70" height="55" rx="8" fill="#F6F3EE"/>
+          <rect x="435" y="214" width="42" height="24" rx="4" fill="#9CC3E6"/>
+          <rect x="250" y="258" width="245" height="14" rx="4" fill="#11161D"/>
+          <circle cx="285" cy="282" r="20" fill="#11161D"/><circle cx="285" cy="282" r="8" fill="#9AA5B4"/>
+          <circle cx="335" cy="282" r="20" fill="#11161D"/><circle cx="335" cy="282" r="8" fill="#9AA5B4"/>
+          <circle cx="460" cy="282" r="20" fill="#11161D"/><circle cx="460" cy="282" r="8" fill="#9AA5B4"/>
+          <!-- excavator -->
+          <rect x="30" y="262" width="150" height="26" rx="13" fill="#11161D"/>
+          <circle cx="50" cy="275" r="9" fill="#5B6573"/><circle cx="105" cy="275" r="9" fill="#5B6573"/><circle cx="160" cy="275" r="9" fill="#5B6573"/>
+          <rect x="55" y="215" width="110" height="48" rx="6" fill="#F28C28"/>
+          <rect x="110" y="180" width="52" height="45" rx="6" fill="#F28C28"/>
+          <rect x="118" y="188" width="36" height="26" rx="3" fill="#9CC3E6"/>
+          <path d="M110 205 L60 120 L72 112 L124 196 Z" fill="#D9741A"/>
+          <path d="M66 116 L20 170 L30 178 L76 124 Z" fill="#D9741A"/>
+          <path d="M14 168 L44 168 L40 196 L10 190 Z" fill="#11161D"/>
+          <circle cx="68" cy="116" r="7" fill="#11161D"/>
+        </svg>
+      </div>
+    </section>
+    <div class="hazard" aria-hidden="true"></div>
+
+    <section id="services">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker">What we do</div>
+          <h2>Our services</h2>
+          <p>One supplier for machinery, materials and transport, so your project keeps moving.</p>
+        </div>
+        <div class="services">
+          <article class="service">
+            <div class="ico" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#D9741A" stroke-width="2"><path d="M3 18h12M5 18v-4h8v4M9 14V9l6-5 4 4-4 1"/><circle cx="6" cy="20" r="1"/><circle cx="12" cy="20" r="1"/></svg></div>
+            <h3>Plant hire</h3>
+            <p>Construction machinery for hire, with or without an operator.</p>
+            <ul><li>TLBs and excavators</li><li>Graders and rollers</li></ul>
+            <span class="todo">Confirm machines with owner</span>
+          </article>
+          <article class="service">
+            <div class="ico" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#D9741A" stroke-width="2"><rect x="2" y="7" width="12" height="9" rx="1"/><path d="M14 10h4l3 3v3h-7"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div>
+            <h3>Transportation</h3>
+            <p>Reliable trucks to move materials and goods to and from your site.</p>
+            <ul><li>Tipper trucks</li><li>Local and long distance</li></ul>
+            <span class="todo">Confirm fleet with owner</span>
+          </article>
+          <article class="service">
+            <div class="ico" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#D9741A" stroke-width="2"><path d="M3 20l5-12 4 6 3-4 6 10z"/></svg></div>
+            <h3>Supply &amp; delivery</h3>
+            <p>Building materials supplied and delivered straight to your site.</p>
+            <ul><li>Sand, stone and gravel</li><li>Delivered on time</li></ul>
+            <span class="todo">Confirm materials with owner</span>
+          </article>
+          <article class="service">
+            <div class="ico" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#D9741A" stroke-width="2"><path d="M4 9h16l-2 10H6z"/><path d="M3 9l2-3h14l2 3"/></svg></div>
+            <h3>Truck bins</h3>
+            <p>Skip and truck bins for building rubble and site clean-ups.</p>
+            <ul><li>Drop-off and collection</li><li>Sites and households</li></ul>
+            <span class="todo">Confirm bin sizes and prices</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="alt">
+      <div class="wrap about">
+        <div>
+          <div class="kicker">About us</div>
+          <h2 style="font-size:clamp(1.7rem,3.4vw,2.4rem);margin:6px 0 14px;color:var(--slate)">Built to contribute to our community</h2>
+          <p>Fore Brothers Transport (Pty) Ltd was incorporated in 2017 as a black-owned business, with the goal of taking part in the mainstream economy and contributing to the economic development of our country.</p>
+          <p>We aim to be a leading black-owned supplier through quality, reliable service, while creating sustainable jobs in the areas where we work.</p>
+        </div>
+        <div class="values">
+          <div class="value"><b>Quality service</b><span>Competent, professional work on every job.</span></div>
+          <div class="value"><b>Value for money</b><span>Reliable products and fair, competitive prices.</span></div>
+          <div class="value"><b>Local jobs</b><span>Creating sustainable work in our communities.</span></div>
+          <div class="value"><b>Reliability</b><span>We arrive when we say we will.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker">Where we work</div>
+          <h2>Serving the Lowveld</h2>
+          <p>Based in Hazyview, working on projects across the region. <span class="todo">Confirm areas with owner</span></p>
+        </div>
+        <div class="areas">
+          <span class="area">Hazyview</span><span class="area">White River</span><span class="area">Mbombela (Nelspruit)</span><span class="area">Bushbuckridge</span><span class="area">Sabie</span><span class="area">Kabokweni</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="how" class="alt">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">How it works</div><h2>Three easy steps</h2></div>
+        <div class="steps">
+          <div class="step"><h3>Tell us what you need</h3><p>Call, WhatsApp or send the quote form with your job details.</p></div>
+          <div class="step"><h3>Get your quote</h3><p>We send you a clear price for the machine, delivery or transport.</p></div>
+          <div class="step"><h3>We deliver</h3><p>Our team arrives on site, on time, ready to work.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="quote">
+      <div class="wrap quote">
+        <div>
+          <div class="kicker">Contact us</div>
+          <h2>Request a quote</h2>
+          <p>Open 7 days a week, 7am to 5pm.</p>
+          <ul class="contacts">
+            <li><a href="tel:+27825414468">📞 <span>082 541 4468<small>Call or WhatsApp</small></span></a></li>
+            <li><a href="tel:+27769841682">📞 <span>076 984 1682<small>Office</small></span></a></li>
+            <li><a href="mailto:info@forebrothers.co.za">✉️ <span>info@forebrothers.co.za<small>Email</small></span></a></li>
+            <li><div>📍 <span>Hazyview, Mpumalanga, 1242<small>Stand 20101, Nyongane <span class="todo">Confirm address</span></small></span></div></li>
+          </ul>
+        </div>
+        <form id="q" novalidate>
+          <h3>Quote request</h3>
+          <div class="row2">
+            <label>Your name<input name="name" autocomplete="name" placeholder="Name" /></label>
+            <label>Company (optional)<input name="company" autocomplete="organization" placeholder="Company" /></label>
+          </div>
+          <label>Service
+            <select name="service"><option>Plant hire</option><option>Transportation</option><option>Supply &amp; delivery</option><option>Truck bins</option><option>Other</option></select>
+          </label>
+          <label>Site location<input name="site" placeholder="e.g. Hazyview, White River" /></label>
+          <label>Job details<textarea name="msg" rows="3" placeholder="What do you need and when?"></textarea></label>
+          <button class="btn btn-orange" type="submit">Send on WhatsApp</button>
+          <p class="form-note">Nothing is stored on this website. Your request opens in WhatsApp.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <span>&copy; <span id="year"></span> Fore Brothers Transport (Pty) Ltd &middot; Hazyview</span>
+      <span>Concept website by Lwazi Nkambule</span>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/27825414468" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9 0-1.4.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.6.3.1.2.1.8-.2 1.4Z"/></svg>
+  </a>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    const toggle = document.querySelector(".menu-toggle"), menu = document.getElementById("menu");
+    toggle.addEventListener("click", () => toggle.setAttribute("aria-expanded", String(menu.classList.toggle("open"))));
+    menu.querySelectorAll("a").forEach(a => a.addEventListener("click", () => menu.classList.remove("open")));
+    const f = document.getElementById("q");
+    f.addEventListener("submit", e => {
+      e.preventDefault();
+      if (!f.name.value.trim()) { f.name.focus(); f.name.style.borderColor = "#D9741A"; return; }
+      const text = [`Hi Fore Brothers, my name is ${f.name.value.trim()}${f.company.value.trim() ? " from " + f.company.value.trim() : ""}.`, `I need a quote for: ${f.service.value}.`, f.site.value.trim() ? `Site: ${f.site.value.trim()}.` : "", f.msg.value.trim()].filter(Boolean).join("\n");
+      window.open(`https://wa.me/27825414468?text=${encodeURIComponent(text)}`, "_blank", "noopener");
+    });
+  </script>
+</body>
+</html>
